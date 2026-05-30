@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Fanta España</title>
+    <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<!-- =============================
+     HEADER
+============================== -->
+<header class="header" id="header">
+    <div class="header__inner">
+
+        <a href="index.html" class="header__logo">
+            <span class="logo-text">fanta</span>
+        </a>
+
+        <nav class="header__nav" id="mainNav">
+            <ul class="nav__list">
+
+                <li class="nav__item">
+                    <a href="marcas.html" class="nav__link">Marcas</a>
+                </li>
+
+                <li class="nav__item nav__item--dropdown">
+                    <button class="nav__link nav__link--dropdown" aria-haspopup="true" aria-expanded="false">
+                        Descubre <span class="dropdown-arrow">▾</span>
+                    </button>
+                    <ul class="dropdown__menu">
+                        <li><a href="#" class="dropdown__link">Novedades</a></li>
+                        <li><a href="#" class="dropdown__link">Sabores</a></li>
+                        <li><a href="#" class="dropdown__link">Recetas</a></li>
+                        <li><a href="#" class="dropdown__link">Experiencias</a></li>
+                    </ul>
+                </li>
+
+                <li class="nav__item nav__item--dropdown">
+                    <button class="nav__link nav__link--dropdown" aria-haspopup="true" aria-expanded="false">
+                        Impacto <span class="dropdown-arrow">▾</span>
+                    </button>
+                    <ul class="dropdown__menu">
+                        <li><a href="#" class="dropdown__link">Medio Ambiente</a></li>
+                        <li><a href="#" class="dropdown__link">Comunidad</a></li>
+                        <li><a href="#" class="dropdown__link">Sostenibilidad</a></li>
+                    </ul>
+                </li>
+
+                <li class="nav__item">
+                    <a href="latas.html" class="nav__link nav__link--cta">Latas</a>
+                </li>
+
+            </ul>
+        </nav>
+
+        <button class="header__burger" id="burgerBtn" aria-label="Abrir menú">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+
+    </div>
+</header>
+
+<!-- =============================
+     MAIN
+============================== -->
+<main>
+
+    <!-- ── HERO ── -->
+    <section class="hero">
+        <div class="hero__bg-shapes">
+            <div class="shape shape--1">🍍</div>
+            <div class="shape shape--2">🥭</div>
+            <div class="shape shape--3">🌺</div>
+            <div class="shape shape--4">🍊</div>
+            <div class="shape shape--5">✨</div>
+        </div>
+
+        <div class="hero__content container">
+            <div class="hero__text">
+                <span class="hero__badge">✨ Nuevo lanzamiento</span>
+                <h1 class="hero__title">El sabor más<br /><em>exótico</em> del verano</h1>
+                <p class="hero__desc">
+                    Fanta Exótico llega con una explosión de frutas tropicales que no habías
+                    probado nunca. Cierra los ojos y deja que te transporte.
+                </p>
+                <a href="latas.html" class="btn btn--primary">Descubre la lata</a>
+            </div>
+
+            <div class="hero__image-wrap">
+                <!-- ⚠️ Sustituye la imagen por assets/images/latas/fanta-exotico.png -->
+                <img
+                        src="assets/images/latas/fanta-exotico.png"
+                        alt="Lata Fanta Exótico"
+                        class="hero__can"
+                />
+                <div class="hero__glow"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ── SABORES DESTACADOS ── -->
+    <section class="flavors">
+        <div class="container">
+            <h2 class="section-title">Todos los sabores</h2>
+            <p class="section-subtitle">De lo clásico a lo inesperado. ¿Cuál es el tuyo?</p>
+
+            <div class="flavors__grid">
+
+                <div class="flavor-card reveal">
+                    <!-- ⚠️ Sustituye por assets/images/latas/fanta-naranja.png -->
+                    <img
+                            src="assets/images/latas/fanta-naranja.png"
+                            alt="Fanta Naranja"
+                            class="flavor-card__img"
+                    />
+                    <span class="flavor-card__name">Naranja</span>
+                </div>
+
+                <div class="flavor-card reveal">
+                    <!-- ⚠️ Sustituye por assets/images/latas/fanta-limon.png -->
+                    <img
+                            src="assets/images/latas/fanta-limon.png"
+                            alt="Fanta Limón"
+                            class="flavor-card__img"
+                    />
+                    <span class="flavor-card__name">Limón</span>
+                </div>
+
+                <div class="flavor-card reveal">
+                    <!-- ⚠️ Sustituye por assets/images/latas/fanta-sandia.png -->
+                    <img
+                            src="assets/images/latas/fanta-sandia.png"
+                            alt="Fanta Sandía"
+                            class="flavor-card__img"
+                    />
+                    <span class="flavor-card__name">Sandía</span>
+                </div>
+
+                <div class="flavor-card reveal">
+                    <!-- ⚠️ Sustituye por assets/images/latas/fanta-exotico.png -->
+                    <img
+                            src="assets/images/latas/fanta-exotico.png"
+                            alt="Fanta Exótico"
+                            class="flavor-card__img"
+                    />
+                    <span class="flavor-card__name">Exótico</span>
+                </div>
+
+            </div>
+
+            <div class="flavors__cta">
+                <a href="latas.html" class="btn btn--secondary">Ver catálogo completo</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ── CLAIM DE MARCA ── -->
+    <section class="brand-claim reveal">
+        <div class="brand-claim__inner container">
+            <div class="brand-claim__text">
+                <h2 class="brand-claim__title">Siente el verano en cada sorbo</h2>
+                <p class="brand-claim__desc">
+                    Fanta es sinónimo de momentos únicos, risas compartidas y ese sabor
+                    que siempre te recuerda al buen tiempo.
+                </p>
+                <a href="marcas.html" class="btn btn--outline">Conoce la marca</a>
+            </div>
+            <div class="brand-claim__visual">
+                <div class="brand-claim__blob"></div>
+                <span class="brand-claim__emoji">🍊🍋🍉🍍</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- ── IMPACTO ── -->
+    <section class="impact">
+        <div class="container">
+            <h2 class="section-title section-title--light">Nuestro compromiso</h2>
+            <p class="section-subtitle section-subtitle--light">Diversión que cuida el planeta.</p>
+
+            <div class="impact__grid">
+
+                <div class="impact__card reveal">
+                    <span class="impact__icon">♻️</span>
+                    <h3>Envases 100% reciclables</h3>
+                    <p>Todas nuestras latas están fabricadas con materiales completamente reciclables.</p>
+                </div>
+
+                <div class="impact__card reveal">
+                    <span class="impact__icon">💧</span>
+                    <h3>Reducción de agua</h3>
+                    <p>Trabajamos cada día para reducir el consumo de agua en nuestra producción.</p>
+                </div>
+
+                <div class="impact__card reveal">
+                    <span class="impact__icon">🌍</span>
+                    <h3>Huella de carbono</h3>
+                    <p>Comprometidos con la neutralidad de carbono antes de 2030.</p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+</main>
+
+<!-- =============================
+     FOOTER
+============================== -->
+<footer class="footer">
+    <div class="footer__inner container">
+
+        <div class="footer__brand">
+            <span class="logo-text logo-text--footer">fanta</span>
+            <p class="footer__tagline">El sabor del verano.</p>
+        </div>
+
+        <div class="footer__links">
+            <div class="footer__col">
+                <h4>Explora</h4>
+                <ul>
+                    <li><a href="marcas.html">Marcas</a></li>
+                    <li><a href="latas.html">Latas</a></li>
+                    <li><a href="#">Descubre</a></li>
+                    <li><a href="#">Impacto</a></li>
+                </ul>
+            </div>
+            <div class="footer__col">
+                <h4>Legal</h4>
+                <ul>
+                    <li><a href="#">Aviso legal</a></li>
+                    <li><a href="#">Política de privacidad</a></li>
+                    <li><a href="#">Cookies</a></li>
+                </ul>
+            </div>
+            <div class="footer__col">
+                <h4>Síguenos</h4>
+                <ul>
+                    <li><a href="#">Instagram</a></li>
+                    <li><a href="#">TikTok</a></li>
+                    <li><a href="#">YouTube</a></li>
+                </ul>
+            </div>
+        </div>
+
+    </div>
+    <div class="footer__bottom">
+        <p>© 2026 Fanta España · Proyecto universitario de rediseño · Todos los derechos reservados.</p>
+    </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
